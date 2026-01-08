@@ -2,37 +2,37 @@
 
 ## Software Engineer | Solutions Architect | Artificial Intelligence & LLM Systems
 
-I am a Software Engineer and Solutions Architect with a strong focus on **Artificial Intelligence, Generative AI, and Large Language Model (LLM)–based systems**, backed by over **5 years of experience in software engineering** and a **postgraduate degree in Artificial Intelligence**.
+I am a Software Engineer and Solutions Architect with a strong focus on **Artificial Intelligence, Generative AI, and Large Language Model (LLM)–based systems**. With **5+ years of experience in software engineering** and a **postgraduate degree in Artificial Intelligence**, I enjoy turning complex ideas into systems that actually work in production (and keep working after deployment).
 
-My professional journey combines **solid engineering foundations** with **hands-on AI implementation**, enabling me to design and deliver **scalable, reliable, and production-ready solutions**. I have worked closely with multidisciplinary teams and international clients, contributing not only through code, but also through **technical leadership, architectural decision-making, and strategic guidance**.
+My professional journey blends **solid engineering fundamentals** with **hands-on AI implementation**. I design solutions that are not only intelligent, but also **scalable, reliable, observable, and maintainable**. Over the years, I’ve worked closely with multidisciplinary teams and international clients, contributing through code, **architectural decisions**, and **technical leadership**—often translating business problems into clean, executable systems.
 
 ---
 
 ## Professional Background
 
 ### Solutions Architect — LEVTY (Aug 2024 – Dec 2025)
-- Designed and implemented **complex, scalable, and secure architectures**.
-- Actively involved in projects leveraging **LLMs, Generative AI, and intelligent workflow automation**.
-- Provided architectural guidance, best practices, and technical mentoring to engineering teams.
-- Supported delivery managers and clients in **estimations, risk mitigation, pricing, and quality metrics**.
-- Acted as a technical reference across projects, ensuring alignment with corporate standards.
+- Designed and delivered **complex, scalable, and secure system architectures**.
+- Actively worked on projects involving **LLMs, Generative AI, and intelligent automation**.
+- Provided architectural guidance, best practices, and **technical mentoring** to engineering teams.
+- Supported delivery managers and clients with **estimations, risk analysis, pricing discussions, and quality metrics**.
+- Served as a technical reference across projects, ensuring architectural consistency and engineering standards.
 
 ### Software Engineer — LEVTY (Aug 2021 – Jul 2024)
-- Developed backend and frontend solutions in **medium- and high-complexity environments**.
-- Worked directly with clients on **requirements gathering, validation, and continuous improvement**.
-- Ensured **code quality, testing, documentation, and production support**.
-- Contributed to technical decision-making and platform architectural evolution.
+- Built backend and frontend solutions in **medium- to high-complexity environments**.
+- Worked directly with clients on **requirements discovery, validation, and continuous improvement**.
+- Maintained strong focus on **code quality, testing, documentation, and production support**.
+- Contributed to architectural evolution and technical decision-making within the platform.
 
-Earlier in my career, I gained experience as an intern and web developer at companies such as **Thomson Reuters Brasil** and others, working with web systems, infrastructure, and technical support.
+Earlier in my career, I worked as an intern and web developer at companies such as **Thomson Reuters Brasil**, gaining experience with web systems, infrastructure, and technical support—learning early that good software is as much about reliability as it is about features.
 
 ---
 
 ## Artificial Intelligence & Generative AI Experience
 
 - Design and configuration of **LLM-based environments** using AWS Bedrock.
-- Integration of **LLM APIs (OpenAI and similar)** into enterprise platforms.
-- Prompt engineering and optimization focused on accuracy and consistency.
-- Use of **JSON Schema** to improve structured output, reliability, and performance of LLM responses.
+- Integration of **LLM APIs (OpenAI and similar providers)** into enterprise platforms.
+- Prompt engineering and optimization with a focus on **accuracy, consistency, and predictability**.
+- Use of **JSON Schema** to enforce structured outputs and improve LLM reliability.
 - Development of **custom knowledge bases** and evaluation of AI solution performance.
 - Academic and applied experience with **Genetic Algorithms and Genetic Programming**, including published research.
 
@@ -45,16 +45,16 @@ Earlier in my career, I gained experience as an intern and web developer at comp
 - Genetic Algorithms and AI-driven optimization
 
 **Backend & Software Engineering**
-- Python, JavaScript (5+ years), Java (academic)
-- REST APIs, JSON Schema, scalable architectures
-- Strong background in testing, maintainability, and clean architecture
+- Python, JavaScript (5+ years), Java (academic background)
+- REST APIs, JSON Schema, scalable system design
+- Strong emphasis on testing, maintainability, and clean architecture
 
 **Frontend**
 - React
 
 **Databases & Infrastructure**
 - SQL databases
-- Git, CI/CD (foundational knowledge)
+- Git and CI/CD (practical foundations)
 - Containers and cloud integrations
 - AWS-based solutions
 
@@ -74,7 +74,7 @@ Earlier in my career, I gained experience as an intern and web developer at comp
 
 ## Professional Profile
 
-I am a professional who values **engineering rigor, clarity, and long-term sustainability of systems**. My approach balances innovation in AI with proven software engineering practices, ensuring solutions are not only intelligent, but also **robust, maintainable, and aligned with real business needs**.
+I value **engineering rigor, clarity, and long-term sustainability**. My approach balances innovation in AI with proven software engineering practices, ensuring solutions are not just impressive demos, but **robust systems that deliver real business value**.
 
 📍 Based in Brazil  
 🌐 GitHub: https://github.com/arielsonalt  
