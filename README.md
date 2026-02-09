@@ -1,3 +1,4 @@
+
 # Arielson Altino de Souza
 
 ## Software Engineer | Solutions Architect | Artificial Intelligence & LLM Systems
@@ -11,6 +12,7 @@ My professional journey blends **solid engineering fundamentals** with **hands-o
 ## Professional Background
 
 ### Solutions Architect — LEVTY (Aug 2024 – Dec 2025)
+
 - Designed and delivered **complex, scalable, and secure system architectures**.
 - Actively worked on projects involving **LLMs, Generative AI, and intelligent automation**.
 - Provided architectural guidance, best practices, and **technical mentoring** to engineering teams.
@@ -18,6 +20,7 @@ My professional journey blends **solid engineering fundamentals** with **hands-o
 - Served as a technical reference across projects, ensuring architectural consistency and engineering standards.
 
 ### Software Engineer — LEVTY (Aug 2021 – Jul 2024)
+
 - Built backend and frontend solutions in **medium- to high-complexity environments**.
 - Worked directly with clients on **requirements discovery, validation, and continuous improvement**.
 - Maintained strong focus on **code quality, testing, documentation, and production support**.
@@ -41,18 +44,22 @@ Earlier in my career, I worked as an intern and web developer at companies such 
 ## Technical Competencies
 
 **AI & Data**
+
 - Generative AI, LLMs, Prompt Engineering, LLM Observability
 - Genetic Algorithms and AI-driven optimization
 
 **Backend & Software Engineering**
+
 - Python, JavaScript (5+ years), Java (academic background)
 - REST APIs, JSON Schema, scalable system design
 - Strong emphasis on testing, maintainability, and clean architecture
 
 **Frontend**
+
 - React
 
 **Databases & Infrastructure**
+
 - SQL databases
 - Git and CI/CD (practical foundations)
 - Containers and cloud integrations
@@ -66,9 +73,10 @@ Earlier in my career, I worked as an intern and web developer at companies such 
 - **Bachelor’s Degree in Information Systems** — IF Sudeste MG (2016–2020)
 
 **Scientific Publications**
-- Optimization of Basic COCOMO Using Genetic Algorithms for Software Effort Estimation  
-- Trend and Severity Failure Prediction in Software Modules Using Genetic Programming  
-- Evaluation of Genetic Algorithms for Effort Estimation in Software Maintenance  
+
+- Optimization of Basic COCOMO Using Genetic Algorithms for Software Effort Estimation
+- Trend and Severity Failure Prediction in Software Modules Using Genetic Programming
+- Evaluation of Genetic Algorithms for Effort Estimation in Software Maintenance
 
 ---
 
@@ -76,6 +84,57 @@ Earlier in my career, I worked as an intern and web developer at companies such 
 
 I value **engineering rigor, clarity, and long-term sustainability**. My approach balances innovation in AI with proven software engineering practices, ensuring solutions are not just impressive demos, but **robust systems that deliver real business value**.
 
-📍 Based in Brazil  
-🌐 GitHub: https://github.com/arielsonalt  
-🔗 LinkedIn: https://www.linkedin.com/in/arielson-altino  
+📍 Based in Brazil
+🌐 GitHub: https://github.com/arielsonalt
+🔗 LinkedIn: https://www.linkedin.com/in/arielson-altino
+
+---
+
+## Professional Portfolio Addendum
+
+**Experience Summary**
+
+- 3+ years of professional experience building backend systems in Python.
+- 3+ years designing and implementing production Large Language Model (LLM) systems.
+
+### LLM Engineering Stack
+
+**Agent Orchestration**
+
+- LangChain
+- LangGraph
+- CrewAI
+- AutoGen (pyautogen)
+- Tool calling, multi‑agent collaboration, stateful execution
+
+**RAG & Retrieval Systems**
+
+- Retrieval-Augmented Generation architectures
+- pgvector / PostgreSQL vector search
+- Semantic search pipelines (chunking, ranking, hybrid retrieval)
+- Context engineering and grounding strategies
+
+**Model Providers**
+
+- OpenAI API
+- AWS Bedrock
+- Provider abstraction layers and fallback strategies
+
+**Evaluation & Observability**
+
+- LangSmith tracing and evaluation datasets
+- Prompt regression testing
+- Token usage monitoring
+- OpenTelemetry instrumentation for AI workflows
+
+**Embeddings & NLP**
+
+- sentence-transformers (SBERT embeddings)
+- Similarity search and ranking
+- Dataset preparation and validation
+
+**AI Infrastructure**
+
+- Redis (conversation memory, caching, rate limiting)
+- Kafka (event-driven ingestion and async AI processing)
+- Containerized microservices for scalable AI workloads
